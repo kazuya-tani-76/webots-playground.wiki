@@ -25,6 +25,7 @@
 - ライン・マーカーが存在しない部分がある（1か所）
 - ロボット以外が自動で動くことはない
 
+<img width="1094" height="653" alt="cargo_competition" src="https://github.com/user-attachments/assets/02c96f9d-a1c1-4da7-81ae-67fe9457a40c" />
 ## サンプル車両
 主催者が用意するロボットを使用できる。
 次の装備を持つ。
